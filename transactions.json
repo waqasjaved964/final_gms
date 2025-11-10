@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2025-11-10",
+    "time": "19:56:39",
+    "item": "Rice",
+    "quantity": 2.0,
+    "unit": "kg",
+    "price": 300,
+    "total": 600.0,
+    "emoji": "🍚",
+    "category": "Staples"
+  }
+]
